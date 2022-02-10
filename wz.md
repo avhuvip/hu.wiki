@@ -1,5 +1,5 @@
 #  AV虎視頻最新地址发布
-# #  ⭐️ 👉 地址 ：<a href="https://www.rs1024.com/" target="_blank">www.rs1024.com</a>
+# #  ⭐️ 👉 地址 ：<a href="https://www.avhu71.com/" target="_blank">www.avhu71.com</a>
 # #  ⭐️ 👉 永久網址 ：<a href="https://www.avhu.com/" target="_blank">www.avhu.com</a>
 
 #  ‼️‼️长按复制到浏览器里面访问以上网址‼️‼️
